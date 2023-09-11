@@ -1,3 +1,4 @@
+## users
 | Column Name        | Data Type   | Details                           |
 |--------------------|-------------|-----------------------------------|
 | id                 | bigint      | not null, primary key             |
