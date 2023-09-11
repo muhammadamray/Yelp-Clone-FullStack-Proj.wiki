@@ -10,7 +10,7 @@
 
 * [Sample State](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Sample-State)
 
-* [Frontend Routes]()
+* [Frontend Routes](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Front-End-Routes)
 
 * [Backend Routes]()
 
