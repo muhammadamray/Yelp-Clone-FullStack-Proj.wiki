@@ -8,7 +8,7 @@
 
 * [Schema](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Schema)
 
-* [Sample State]()
+* [Sample State](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Sample-State)
 
 * [Frontend Routes]()
 
