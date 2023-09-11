@@ -4,7 +4,7 @@
 
 ## Not Yelp! Design Documents
 
-### Feature List
+### [Feature List][https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Feature-List]
 
 ### Schema
 
