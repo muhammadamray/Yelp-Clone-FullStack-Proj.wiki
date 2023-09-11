@@ -4,7 +4,7 @@
 
 ## Not Yelp! Design Documents
 
-### [Feature List](#feature-list)
+### Feature List
 
 ### Schema
 
