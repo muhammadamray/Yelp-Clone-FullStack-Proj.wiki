@@ -4,13 +4,13 @@
 
 ## Not Yelp! Design Documents
 
-[Feature List](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Feature-List)
+* [Feature List](https://github.com/muhammadamray/Yelp-Clone-FullStack-Proj/wiki/Feature-List)
 
-### Schema
+* Schema
 
-### Sample State
+* Sample State
 
-### Frontend Routes
+* Frontend Routes
 
-### Backend Routes
+* Backend Routes
 
