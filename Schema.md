@@ -28,7 +28,7 @@
 * `user_id` references `user`
 * `business_id` references `business`
 * `belongs to user`
-* `belongs to business
+* `belongs to business`
 
 ## Businesses
 | Column Name   | Data Type   | Details                           |
