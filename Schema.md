@@ -1,4 +1,4 @@
-## `Users`
+## `users`
 | Column Name        | Data Type   | Details                           |
 |--------------------|-------------|-----------------------------------|
 | `id`                 | bigint      | not null, primary key             |
@@ -15,7 +15,7 @@
 * index on `session_token, unique: true`
 * `user has many reviews`
 
-## `Reviews`
+## `reviews`
 | Column Name    | Data Type   | Details                           |
 |----------------|-------------|-----------------------------------|
 | `id`             | bigint      | not null, primary key             |
@@ -30,7 +30,7 @@
 * `belongs to user`
 * `belongs to business`
 
-## Businesses
+## businesses
 | Column Name   | Data Type   | Details                           |
 |---------------|-------------|-----------------------------------|
 | `id`            | bigint      | not null, primary key             |
