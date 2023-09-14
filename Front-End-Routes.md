@@ -2,6 +2,8 @@
   - Splash
 - /login
   - SessionForm
+- /signup
+  - SessionForm
 - /users/:userId
   - ProfileComponent
   - ReviewsListComponent
@@ -9,8 +11,8 @@
 - /search
   - SearchComponent
   - GoogleMapComponent
-    - /search/business
-      - BusinessSearchResultComponent
+- /search/business
+  - BusinessSearchResultComponent
 - /businesses/:businessId
   - BusinessComponent
   - BusinessReviewsComponent
