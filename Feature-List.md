@@ -1,3 +1,5 @@
+Not Yelp!, a Yelp clone, is a review and recommendation platform where users can post and discover detailed reviews and ratings for various businesses and services, enabling them to make informed decisions and engage with the community through comments and likes on reviews.
+
 1. **Website Hosting (0.5 days)**
    - Deploying the application on a hosting platform.
 
