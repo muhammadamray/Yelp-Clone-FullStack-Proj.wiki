@@ -4,7 +4,7 @@
 ## API Endpoints
 `Users`
 
-- `**GET /api/users**` - Retrieve a list of users.
+- `*GET /api/users*` - Retrieve a list of users.
 - `**POST /api/users**` - Create a new user.
 - `**GET /api/users/:id**` - Retrieve a specific user by user ID.
 - `**DELETE /api/users/:id**` - Delete a specific user by user ID.
