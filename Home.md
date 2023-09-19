@@ -1,6 +1,6 @@
 ## Welcome to Not Yelp!.... A Yelp Clone
 
-[**Live-Link**]()
+[**Live-Link**](https://not-yelp-web-service.onrender.com/login)
 
 ## Not Yelp! Design Documents
 
